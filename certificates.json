@@ -1,0 +1,227 @@
+[
+  {
+    "label": "IBM-72", "group": "Z6xZ6", "n": 72, "k": 12, "d": 6, "d_X": 6, "d_Z": 6,
+    "weight": 6, "kd2_over_n": 6.0000, "rate": 0.166667, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [18,1,2], "B": [3,6,12],
+    "witness_X_support": [0,3,6,12,27,30],
+    "witness_Z_support": [0,1,4,5,18,20],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 462, "certified": true
+  },
+  {
+    "label": "IBM-90", "group": "Z15xZ3", "n": 90, "k": 8, "d": 10, "d_X": 10, "d_Z": 10,
+    "weight": 6, "kd2_over_n": 8.8889, "rate": 0.088889, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [27,1,2], "B": [0,6,21],
+    "witness_X_support": [0,3,9,15,24,30,48,66,67,68],
+    "witness_Z_support": [0,1,2,18,19,38,50,56,65,80],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 57542, "certified": true
+  },
+  {
+    "label": "IBM-108", "group": "Z9xZ6", "n": 108, "k": 8, "d": 10, "d_X": 10, "d_Z": 10,
+    "weight": 6, "kd2_over_n": 7.4074, "rate": 0.074074, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [18,1,2], "B": [3,6,12],
+    "witness_X_support": [0,29,38,45,64,71,79,80,101,103],
+    "witness_Z_support": [0,5,14,21,30,38,56,79,94,101],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 73237, "certified": true
+  },
+  {
+    "label": "IBM-144-Gross", "group": "Z12xZ6", "n": 144, "k": 12, "d": 12, "d_X": 12, "d_Z": 12,
+    "weight": 6, "kd2_over_n": 12.0000, "rate": 0.083333, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [18,1,2], "B": [3,6,12],
+    "witness_X_support": [0,3,6,12,27,30,36,39,42,48,63,66],
+    "witness_Z_support": [0,1,2,3,4,5,55,58,121,124,127,130],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 571724, "certified": true
+  },
+  {
+    "label": "W6-Z28-56", "group": "Z28", "n": 56, "k": 6, "d": 8, "d_X": 8, "d_Z": 8,
+    "weight": 6, "kd2_over_n": 6.8571, "rate": 0.107143, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,1,3], "B": [0,5,11],
+    "witness_X_support": [0,6,17,22,23,51,52,53],
+    "witness_Z_support": [0,1,2,18,20,21,30,54],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 6129, "certified": true
+  },
+  {
+    "label": "W6-Z3xZ12-72", "group": "Z3xZ12", "n": 72, "k": 8, "d": 8, "d_X": 8, "d_Z": 8,
+    "weight": 6, "kd2_over_n": 7.1111, "rate": 0.111111, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,1,5], "B": [0,12,33],
+    "witness_X_support": [0,3,15,27,60,61,65,69],
+    "witness_Z_support": [0,1,3,4,6,7,9,10],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 5947, "certified": true
+  },
+  {
+    "label": "W6-Z49-98", "group": "Z49", "n": 98, "k": 6, "d": 12, "d_X": 12, "d_Z": 12,
+    "weight": 6, "kd2_over_n": 8.8163, "rate": 0.061224, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,1,3], "B": [0,10,22],
+    "witness_X_support": [0,2,5,12,24,27,37,42,51,91,92,93],
+    "witness_Z_support": [0,1,2,3,42,44,45,46,49,74,86,96],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 638672, "certified": true
+  },
+  {
+    "label": "W6-Z60-120", "group": "Z60", "n": 120, "k": 8, "d": 12, "d_X": 12, "d_Z": 12,
+    "weight": 6, "kd2_over_n": 9.6000, "rate": 0.066667, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,1,4], "B": [0,9,22],
+    "witness_X_support": [0,4,8,13,17,30,34,38,43,47,64,94],
+    "witness_Z_support": [0,1,2,3,7,10,14,17,18,58,76,78],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 610464, "certified": true
+  },
+  {
+    "label": "W6-Z63-126a", "group": "Z63", "n": 126, "k": 12, "d": 10, "d_X": 10, "d_Z": 10,
+    "weight": 6, "kd2_over_n": 9.5238, "rate": 0.095238, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,1,6], "B": [0,11,25],
+    "witness_X_support": [0,14,22,33,38,47,49,60,71,101],
+    "witness_Z_support": [0,1,2,5,59,65,68,78,103,117],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 55018, "certified": true
+  },
+  {
+    "label": "W6-Z63-126b", "group": "Z63", "n": 126, "k": 6, "d": 14, "d_X": 14, "d_Z": 14,
+    "weight": 6, "kd2_over_n": 9.3333, "rate": 0.047619, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,1,5], "B": [0,16,45],
+    "witness_X_support": [0,2,4,18,20,26,31,34,44,50,60,66,94,107],
+    "witness_Z_support": [0,1,2,3,4,5,52,55,56,59,61,63,97,113],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 6606692, "certified": true
+  },
+  {
+    "label": "W6-Z6xZ12-144", "group": "Z6xZ12", "n": 144, "k": 12, "d": 12, "d_X": 12, "d_Z": 12,
+    "weight": 6, "kd2_over_n": 12.0000, "rate": 0.083333, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,1,38], "B": [0,12,27],
+    "witness_X_support": [0,3,6,9,15,21,24,30,51,57,63,69],
+    "witness_Z_support": [0,1,2,3,6,7,8,9,37,41,43,47],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 604540, "certified": true
+  },
+  {
+    "label": "W8-Z42-84", "group": "Z42", "n": 84, "k": 12, "d": 10, "d_X": 10, "d_Z": 10,
+    "weight": 8, "kd2_over_n": 14.2857, "rate": 0.142857, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,1,3,13], "B": [0,4,19,24],
+    "witness_X_support": [0,5,17,18,22,27,46,60,68,78],
+    "witness_Z_support": [0,1,2,32,38,44,56,76,80,81],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 280001, "certified": true
+  },
+  {
+    "label": "W8-Z6xZ8-96", "group": "Z6xZ8", "n": 96, "k": 10, "d": 12, "d_X": 12, "d_Z": 12,
+    "weight": 8, "kd2_over_n": 15.0000, "rate": 0.104167, "girth": 4, "four_cycles_HX": 24, "four_cycles_HZ": 24,
+    "A": [0,46,24,41], "B": [0,36,30,11],
+    "witness_X_support": [0,20,21,31,36,42,46,47,53,60,82,84],
+    "witness_Z_support": [0,1,10,23,24,39,41,44,46,47,81,92],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 4119974, "certified": true
+  },
+  {
+    "label": "W8-Z51-102", "group": "Z51", "n": 102, "k": 22, "d": 9, "d_X": 9, "d_Z": 9,
+    "weight": 8, "kd2_over_n": 17.4706, "rate": 0.215686, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,3,28,43], "B": [0,2,9,41],
+    "witness_X_support": [0,5,10,12,19,41,58,79,94],
+    "witness_Z_support": [0,3,5,8,31,55,64,67,99],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 54002, "certified": true
+  },
+  {
+    "label": "W8-Z4xZ14-112", "group": "Z4xZ14", "n": 112, "k": 14, "d": 12, "d_X": 12, "d_Z": 12,
+    "weight": 8, "kd2_over_n": 18.0000, "rate": 0.125000, "girth": 4, "four_cycles_HX": 112, "four_cycles_HZ": 112,
+    "A": [0,25,31,51], "B": [0,11,43,41],
+    "witness_X_support": [0,3,16,26,36,40,46,53,69,72,82,92],
+    "witness_Z_support": [0,25,30,42,46,50,58,59,62,72,85,102],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 2919535, "certified": true
+  },
+  {
+    "label": "W8-Z6xZ10-120", "group": "Z6xZ10", "n": 120, "k": 16, "d": 12, "d_X": 12, "d_Z": 12,
+    "weight": 8, "kd2_over_n": 19.2000, "rate": 0.133333, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,18,10,42], "B": [0,24,43,23],
+    "witness_X_support": [0,3,7,8,27,40,43,64,74,90,108,118],
+    "witness_Z_support": [0,1,2,10,26,36,39,90,104,110,111,113],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 3538250, "certified": true
+  },
+  {
+    "label": "W8-Z63-126", "group": "Z63", "n": 126, "k": 18, "d": 12, "d_X": 12, "d_Z": 12,
+    "weight": 8, "kd2_over_n": 20.5714, "rate": 0.142857, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,6,32,35], "B": [0,25,39,52],
+    "witness_X_support": [0,11,13,15,16,29,40,49,67,78,104,112],
+    "witness_Z_support": [0,3,6,7,12,43,46,64,77,91,109,123],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 3412083, "certified": true
+  },
+  {
+    "label": "W8-Z63-126d13", "group": "Z63", "n": 126, "k": 14, "d": 13, "d_X": 13, "d_Z": 13,
+    "weight": 8, "kd2_over_n": 18.7778, "rate": 0.111111, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,29,40,4], "B": [0,42,49,44],
+    "witness_X_support": [0,7,14,23,25,28,44,45,49,65,85,108,121],
+    "witness_Z_support": [0,4,16,18,20,41,54,67,76,81,101,106,125],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 12509547, "certified": true
+  },
+  {
+    "label": "W8-Z8xZ8-128", "group": "Z8xZ8", "n": 128, "k": 12, "d": 14, "d_X": 14, "d_Z": 14,
+    "weight": 8, "kd2_over_n": 18.3750, "rate": 0.093750, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,31,19,6], "B": [0,15,18,23],
+    "witness_X_support": [0,3,27,42,46,49,53,56,72,84,87,109,123,125],
+    "witness_Z_support": [0,6,36,40,48,50,52,60,66,77,104,109,118,124],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 49376849, "certified": true
+  },
+  {
+    "label": "W8-Z3xZ4xZ6-144", "group": "Z3xZ4xZ6", "n": 144, "k": 14, "d": 14, "d_X": 14, "d_Z": 14,
+    "weight": 8, "kd2_over_n": 19.0556, "rate": 0.097222, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,49,7,50], "B": [0,10,36,47],
+    "witness_X_support": [0,20,39,43,55,56,74,90,91,95,104,118,137,141],
+    "witness_Z_support": [0,7,14,22,30,35,36,44,64,66,84,95,97,107],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 47580261, "certified": true
+  },
+  {
+    "label": "W8-Z73-146", "group": "Z73", "n": 146, "k": 20, "d": 12, "d_X": 12, "d_Z": 12,
+    "weight": 8, "kd2_over_n": 19.7260, "rate": 0.136986, "girth": 4, "four_cycles_HX": 146, "four_cycles_HZ": 146,
+    "A": [0,9,43,53], "B": [0,2,26,46],
+    "witness_X_support": [0,11,27,29,53,75,86,95,109,119,129,130],
+    "witness_Z_support": [0,10,24,33,44,62,63,90,92,108,119,139],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 2468854, "certified": true
+  },
+  {
+    "label": "W8-Z6xZ14-168", "group": "Z6xZ14", "n": 168, "k": 20, "d": 14, "d_X": 14, "d_Z": 14,
+    "weight": 8, "kd2_over_n": 23.3333, "rate": 0.119048, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,74,33,45], "B": [0,25,50,23],
+    "witness_X_support": [0,2,4,6,8,10,12,42,44,46,48,50,52,54],
+    "witness_Z_support": [0,33,41,43,72,80,92,101,117,128,142,144,151,167],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 38635167, "certified": true
+  },
+  {
+    "label": "W8-Z85-170", "group": "Z85", "n": 170, "k": 18, "d": 14, "d_X": 14, "d_Z": 14,
+    "weight": 8, "kd2_over_n": 20.7529, "rate": 0.105882, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,13,34,38], "B": [0,83,20,37],
+    "witness_X_support": [0,1,2,21,24,38,41,50,108,122,129,133,155,156],
+    "witness_Z_support": [0,1,23,27,34,48,106,115,118,132,135,154,155,156],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 57982683, "certified": true
+  },
+  {
+    "label": "W8-Z89-178", "group": "Z89", "n": 178, "k": 24, "d": 13, "d_X": 13, "d_Z": 13,
+    "weight": 8, "kd2_over_n": 22.7865, "rate": 0.134831, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,23,28,78], "B": [0,2,20,85],
+    "witness_X_support": [0,2,4,10,24,30,81,85,110,116,121,149,177],
+    "witness_Z_support": [0,18,23,33,34,61,66,72,97,99,103,114,134],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 9420323, "certified": true
+  },
+  {
+    "label": "W8-Z6xZ15-180", "group": "Z6xZ15", "n": 180, "k": 20, "d": 14, "d_X": 14, "d_Z": 14,
+    "weight": 8, "kd2_over_n": 21.7778, "rate": 0.111111, "girth": 6, "four_cycles_HX": 0, "four_cycles_HZ": 0,
+    "A": [0,52,88,73], "B": [0,9,50,51],
+    "witness_X_support": [0,1,4,6,11,12,13,45,46,49,51,56,57,58],
+    "witness_Z_support": [90,91,92,97,99,102,103,135,136,137,142,144,147,148],
+    "exact_unsat_below_d": true, "automorphism_verified": true, "witnesses_verified": true,
+    "NC1_bitflip_rejected": true, "NC2_d_plus_1_caught": true, "proof_nodes": 93127922, "certified": true
+  }
+]

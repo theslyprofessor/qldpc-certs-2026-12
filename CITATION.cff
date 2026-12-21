@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these certified qLDPC codes or verifier, please cite this repository."
+type: software
+title: "Exact Zero-Float Sparse Weight-6/8 qLDPC Code Certification Suite"
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/theslyprofessor/qldpc-certs-2026-12"
+authors:
+  - family-names: Tiruviluamala
+    given-names: Nakul
+    affiliation: "Southwestern College"
+    orcid: "https://orcid.org/0009-0006-0839-4667"
+keywords:
+  - quantum error correction
+  - qLDPC
+  - bivariate bicycle codes
+  - exact distance verification
+  - branch and bound
